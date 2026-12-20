@@ -25,7 +25,11 @@ berbagi fondasi mathjs/LaTeX dan gaya. Tidak perlu repositori terpisah per mode.
 - Memindahkan CSS ke `css/style.css`.
 - Mengganti `onclick` global dengan tombol ber-`id` dan listener DOM.
 - Mempertahankan `legacy/script.original.js` dan `legacy/README.md`.
-- Menambahkan `package.json`, `tests/`, README, dan LICENSE.
+- Menggabungkan blok responsif HP dari remote ke `css/style.css` dan
+  menormalkan spasi/trailing whitespace HTML.
+- Menghapus `script.js` dan `style.css` akar yang sudah diganti modul dan
+  `css/style.css`.
+- Menambahkan `package.json`, `tests/`, README, LICENSE, dan `docs/audit.md`.
 
 Perbaikan yang muncul: menghapus blok komentar duplikat pada bagian
 differentiation, memastikan modul hanya menginisialisasi halaman yang memiliki
