@@ -1,0 +1,14 @@
+{
+  "name": "bercounting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kalkulator matematika dengan langkah-langkah: integral, turunan, persamaan diferensial, dan aljabar linear",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8081"
+  },
+  "devDependencies": {
+    "mathjs": "^15.3.0"
+  }
+}
